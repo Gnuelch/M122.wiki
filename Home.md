@@ -21,7 +21,7 @@ Wir haben diese Aufgabe gewählt erstens weil sie uns interessiert und weil die 
 
 - FolderUL.ps1: Script um Ordner hochzuladen
 
-- Changelog.ps1: Script liest, downlaoded, vergleicht und erstellt einen Changelog mit welchem die Synchronisation ermöglicht wird.
+- Changelog.ps1: Script liest, downloaded, vergleicht und erstellt einen Changelog mit welchem die Synchronisation ermöglicht wird.
 
 ### Eine Art Diagramm
 
