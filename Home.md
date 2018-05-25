@@ -13,16 +13,20 @@ Wir haben diese Aufgabe gewählt erstens weil sie uns interessiert und weil die 
 
 ### Anforderungen
 
-- Script to download Files
+- FileDL.ps1:  Script um Dateien herunterzuladen
 
-- Script to download Folders
+- FolderDL.ps1: Script um Ordner herunterzuladen
 
-- Script to upload Files
+- FileUL.ps1: Script um Dateien hochzuladen
 
-- Script to upload Folders
+- FolderUL.ps1: Script um Ordner hochzuladen
 
-- Script to compare Files & Folders to check for changes
- 
+- StartScript.ps1: Script um die anderen Scripts auszuführen
+
+### Eine Art Diagramm
+
+![ffs](https://gitlab.com/uploads/-/system/temp/88deef7b88820553ef19d9b771382a39/m122scriptcaseuse.svg)
+
 ### Lösungsdesign
 
 later
