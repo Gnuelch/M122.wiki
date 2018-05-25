@@ -27,6 +27,10 @@ Wir haben diese Aufgabe gewählt erstens weil sie uns interessiert und weil die 
 
 ![ffs](https://gitlab.com/uploads/-/system/temp/88deef7b88820553ef19d9b771382a39/m122scriptcaseuse.svg)
 
+### Eine andere Art Diagramm
+
+![ffsfs](https://gitlab.com/uploads/-/system/temp/2841efafbb649e03d0edcf702cc35a9f/M122_activity_diagram.svg)
+
 ### Lösungsdesign
 
 later
