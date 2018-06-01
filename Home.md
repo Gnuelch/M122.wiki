@@ -31,6 +31,10 @@ Wir haben diese Aufgabe gewählt erstens weil sie uns interessiert und weil die 
 
 ![ffsfs](https://gitlab.com/uploads/-/system/temp/2841efafbb649e03d0edcf702cc35a9f/M122_activity_diagram.svg)
 
+### Noch eine Art Diagramm
+
+![ffs](https://gitlab.com/uploads/-/system/temp/efc06653446073a4fbf428bb58165af7/Diagram.svg)
+
 ### Lösungsdesign
 
 later
