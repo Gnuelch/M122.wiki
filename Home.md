@@ -35,6 +35,4 @@ Wir haben diese Aufgabe gewählt erstens weil sie uns interessiert und weil die 
 
 ![ffs](https://gitlab.com/uploads/-/system/temp/f64c08417bf4e15e1e333e2df1e2a76a/Diagram__1_.svg)
 
-### Lösungsdesign
 
-later
