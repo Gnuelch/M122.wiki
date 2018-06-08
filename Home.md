@@ -23,15 +23,15 @@ Wir haben diese Aufgabe gewählt erstens weil sie uns interessiert und weil die 
 
 - Changelog.ps1: Script liest, downloaded, vergleicht und erstellt einen Changelog mit welchem die Synchronisation ermöglicht wird.
 
-### Eine Art Diagramm
+### Anwendungsfalldiagramm
 
 ![ffs](https://gitlab.com/uploads/-/system/temp/88deef7b88820553ef19d9b771382a39/m122scriptcaseuse.svg)
 
-### Eine andere Art Diagramm
+### Aktivitätsdiagramm
 
 ![ffsfs](https://gitlab.com/uploads/-/system/temp/2841efafbb649e03d0edcf702cc35a9f/M122_activity_diagram.svg)
 
-### Noch eine Art Diagramm
+### Sequenzdiagramm
 
 ![ffs](https://gitlab.com/uploads/-/system/temp/f64c08417bf4e15e1e333e2df1e2a76a/Diagram__1_.svg)
 
